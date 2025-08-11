@@ -9,4 +9,6 @@ Student portal demo
 
  Grades – View results and performance reports.
 
+
  Announcements – Get updates from faculty/admin.
+ this portal  is  designed by the vasavi
