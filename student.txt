@@ -1,0 +1,12 @@
+Student portal demo
+ Login/Signup – Secure access for students.
+
+ Course – View enrolled courses & materials.
+
+ Timetable – Check class schedules & exams.
+
+ Assignments – Submit and track progress.
+
+ Grades – View results and performance reports.
+
+ Announcements – Get updates from faculty/admin.
